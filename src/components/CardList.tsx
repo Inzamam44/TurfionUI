@@ -249,6 +249,8 @@ export default function CardList() {
                     const target = e.target as HTMLImageElement;
                     target.src = 'https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';
                   }}
+                      loading="lazy"
+                      decoding="async"
                 />
               )}
               <div className="absolute top-2 left-2">

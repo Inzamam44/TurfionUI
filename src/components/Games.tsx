@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { db } from '../lib/firebase';
-import { collection, onSnapshot, query, where, doc, getDoc, updateDoc, getDocs, addDoc } from 'firebase/firestore';
+import { collection, onSnapshot, query, where, doc, getDoc, updateDoc, addDoc } from 'firebase/firestore';
 import { useNavigate } from 'react-router-dom';
 import { Clock, Users, Calendar, MapPin, X, LogIn, Search, Filter, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
@@ -754,6 +754,8 @@ const Games: React.FC = () => {
                         src={game.cardImageUrl} 
                         alt={game.cardTitle} 
                         className="w-full h-full object-cover"
+                        loading="lazy"
+                        decoding="async"
                         onError={(e) => {
                           const target = e.target as HTMLImageElement;
                           target.src = 'https://images.pexels.com/photos/3657154/pexels-photo-3657154.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2';

@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "analyze": "cross-env ANALYZE=true vite build",
+    "postinstall": "chmod +x node_modules/.bin/vite",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -39,8 +41,11 @@
     "postcss": "^8.4.35",
     "tailwindcss": "^3.4.1",
     "typescript": "^5.5.3",
-    "typescript-eslint": "^8.3.0"
+    "typescript-eslint": "^8.3.0",
+    "rollup-plugin-visualizer": "^5.9.0",
+    "cross-env": "^7.0.3"
   },
+  
   "engines": {
     "node": ">=18"
   }
